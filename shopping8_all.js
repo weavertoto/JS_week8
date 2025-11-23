@@ -12,10 +12,10 @@
 
 // 訂單區塊
 //  驗證內容：先在前端進行驗證，通過後再送出訂單，減少資源耗費
-//   [  ] 檢查購物車有無商品
-//   [  ] 檢查表單欄位是否有填寫
-//   [  ] 送出訂單
-//   [  ] 送出後清空表單
+//   [ V ] 檢查購物車有無商品
+//   [ V ] 檢查表單欄位是否有填寫
+//   [ V ] 送出訂單
+//   [ V ] 送出後清空表單
 
 
 
@@ -500,4 +500,5 @@ orderInfoBtn.addEventListener("click",function(e){
 //     .catch(function(error){
 //     console.log(error.response.data.message);
 //   });
+
 // }
